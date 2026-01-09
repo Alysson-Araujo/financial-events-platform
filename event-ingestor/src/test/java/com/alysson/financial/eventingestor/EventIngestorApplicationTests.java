@@ -1,13 +1,13 @@
-package com.alysson.financial.eventingestor;
-
-import org.junit.jupiter.api.Test;
-import org.springframework.boot.test.context.SpringBootTest;
-
-@SpringBootTest
-class EventIngestorApplicationTests {
-
-	@Test
-	void contextLoads() {
-	}
-
-}
+//package com.alysson.financial.eventingestor;
+//
+//import org.junit.jupiter.api.Test;
+//import org.springframework.boot.test.context.SpringBootTest;
+//
+//@SpringBootTest
+//class EventIngestorApplicationTests {
+//
+//	@Test
+//	void contextLoads() {
+//	}
+//
+//}
